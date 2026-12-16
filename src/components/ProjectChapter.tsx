@@ -44,7 +44,7 @@ export function ProjectChapter({
             "Font for all" style is chosen in Site settings. */}
         {useSvg ? (
           <motion.img
-            src={`/dividers/${project.number}.svg`}
+            src={`/dividers/${project.number}.png`}
             alt=""
             aria-hidden
             onError={() => setSvgFailed(true)}
