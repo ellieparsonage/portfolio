@@ -71,15 +71,6 @@ export function ProjectChapter({
           className="relative z-10 px-[5vw] text-center text-paper"
           style={{ y: titleY }}
         >
-          <motion.p
-            className="mono-label mb-4"
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2, duration: 0.7 }}
-          >
-            {project.number} / {project.category}
-          </motion.p>
           <div className="overflow-hidden pb-[0.1em]">
             <motion.h2
               className="display type-divider"
