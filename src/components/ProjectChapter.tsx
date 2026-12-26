@@ -126,7 +126,7 @@ export function ProjectChapter({
                 <dt>Year</dt>
                 <dd className="text-ink">{project.year}</dd>
               </>
-            ) : null
+         ) : null}
           </dl>
         </div>
       </div>
